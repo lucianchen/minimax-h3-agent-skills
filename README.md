@@ -102,3 +102,6 @@ python skills/generate-minimax-h3-video/scripts/verify_video.py `
 
 云端价格与权益可能变化；本包截图记录的是 **2026-08-24 实际登录页面**，不要当作长期报价。
 
+## License
+
+本项目采用 [MIT License](LICENSE)。
