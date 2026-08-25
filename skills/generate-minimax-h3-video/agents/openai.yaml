@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate MiniMax H3 Video"
+  short_description: "Plan, route, render, and verify H3 video packages"
+  default_prompt: "Use $generate-minimax-h3-video to plan a video, choose the right generation tool and quality profile, and deliver a reproducible render package."

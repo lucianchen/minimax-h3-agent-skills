@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "render_id": "56b6ac93-7ccc-4c30-81d1-ebda64b735c9",
+  "created_at": "2026-08-25T01:26:58.518229+00:00",
+  "project": "jiaozi-fan-action",
+  "engine": "grok-imagine",
+  "mode": "i2va",
+  "delivery": {
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 10.0,
+    "fps": 24.0,
+    "audio": true
+  },
+  "generation": {
+    "steps": null,
+    "turbo": false,
+    "seed": null
+  },
+  "prompt": {
+    "path": "prompts/grok-imagine-prompt.md",
+    "exists": true,
+    "bytes": 8560,
+    "sha256": "F96962EBB80015093E3F48FF8A7D0FE59999533B0065C1D82B564D1FB3CFC784"
+  },
+  "references": [
+    {
+      "path": "references/jiaozi-hero-reference.jpg",
+      "exists": true,
+      "bytes": 485848,
+      "sha256": "E831E959FE2E6506336C36086D6389E2572F2B450BCA17C12019554AB7A10382"
+    }
+  ],
+  "cost": {
+    "value": 1.0,
+    "currency": "USD",
+    "basis": "allocation scenario: USD30 monthly plan divided by 30 successful clips; marginal cash USD0 within plan",
+    "status": "allocated"
+  },
+  "result": {
+    "job_id": "65659ac7-670b-49d4-88a2-63e9b80b0e34",
+    "master_path": "../media/grok-imagine-raw.mp4",
+    "normalized_720p_path": "../media/grok-imagine-720p.mp4",
+    "runtime_seconds": null,
+    "retries": 0
+  }
+}

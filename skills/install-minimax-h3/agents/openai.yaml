@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install MiniMax H3"
+  short_description: "Probe hardware and install a safe local H3 stack"
+  default_prompt: "Use $install-minimax-h3 to inspect this machine and plan or perform a compatible local MiniMax H3 installation."

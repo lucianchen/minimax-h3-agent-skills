@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "render_id": "789f0aed-3ad9-4118-b861-5295cc5b00fc",
+  "created_at": "2026-08-25T01:26:58.793283+00:00",
+  "project": "jiaozi-fan-action",
+  "engine": "jimeng",
+  "mode": "i2va",
+  "delivery": {
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 10.0,
+    "fps": 24.0,
+    "audio": true
+  },
+  "generation": {
+    "steps": null,
+    "turbo": false,
+    "seed": null
+  },
+  "prompt": {
+    "path": "prompts/jimeng-seedance-prompt.md",
+    "exists": true,
+    "bytes": 6601,
+    "sha256": "E8BBBCD51E369905F477530B5CB8C95DF8483C88F9F312DEF9B36C88F33B6514"
+  },
+  "references": [
+    {
+      "path": "references/jiaozi-hero-reference.jpg",
+      "exists": true,
+      "bytes": 485848,
+      "sha256": "E831E959FE2E6506336C36086D6389E2572F2B450BCA17C12019554AB7A10382"
+    }
+  ],
+  "cost": {
+    "value": 140.0,
+    "currency": "CREDITS",
+    "basis": "actual UI charge; nominal value about CNY11.38 at CNY10 per 123 credits",
+    "status": "measured"
+  },
+  "result": {
+    "job_id": null,
+    "master_path": "../media/jimeng-seedance-raw.mp4",
+    "normalized_720p_path": "../media/jimeng-seedance-720p.mp4",
+    "runtime_seconds": null,
+    "retries": 0
+  }
+}

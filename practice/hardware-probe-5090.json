@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "python": "3.13.11",
+    "python_executable": "C:\\AIWorkspaces\\ComfyUI\\ComfyUI20260608\\python_embeded\\python.exe"
+  },
+  "system_ram_gib": 61.56,
+  "nvidia_gpus": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 5090",
+      "vram_mib": 32607,
+      "driver": "591.44",
+      "compute_capability": "12.0"
+    }
+  ],
+  "selected_gpu": {
+    "index": 0,
+    "name": "NVIDIA GeForce RTX 5090",
+    "vram_mib": 32607,
+    "driver": "591.44",
+    "compute_capability": "12.0"
+  },
+  "torch": {
+    "installed": true,
+    "version": "2.12.0+cu130",
+    "cuda_runtime": "13.0",
+    "cuda_available": true,
+    "device_count": 1
+  },
+  "comfyui": {
+    "root": "repos/ComfyUI-H3",
+    "version": "0.33.0",
+    "native_h3_node": true
+  },
+  "models_dir": "C:\\AIWorkspaces\\ComfyUI\\ComfyUI20260608\\ComfyUI\\models",
+  "models_volume_free_gib": 1129.04,
+  "recommended_profile": "quality-32gb",
+  "recommended_settings": {
+    "smoke": {
+      "resolution": "864x480",
+      "duration_seconds": 5,
+      "steps": 4,
+      "turbo": true
+    },
+    "final": {
+      "resolution": "1344x768",
+      "duration_seconds": 10,
+      "steps": 20,
+      "turbo": false
+    },
+    "launcher_flags": [
+      "--reserve-vram",
+      "1",
+      "--async-offload",
+      "2",
+      "--cache-none"
+    ]
+  },
+  "notes": [
+    "Profile thresholds are conservative project heuristics, not official MiniMax minimum requirements.",
+    "Run a short smoke render before increasing duration, resolution, or sampling steps."
+  ]
+}

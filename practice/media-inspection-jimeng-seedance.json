@@ -1,0 +1,46 @@
+{
+  "path": "../media/jimeng-seedance-720p.mp4",
+  "bytes": 2955216,
+  "video": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "frames": 241,
+    "duration_seconds": 10.041666666666666
+  },
+  "audio": [
+    {
+      "codec": "aac",
+      "sample_rate": 44100,
+      "channels": 2
+    }
+  ],
+  "checks": [
+    {
+      "name": "width",
+      "ok": true,
+      "expected": 1280,
+      "actual": 1280
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "expected": 720,
+      "actual": 720
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "expected": 10.0,
+      "actual": 10.041666666666666
+    },
+    {
+      "name": "fps",
+      "ok": true,
+      "expected": 24.0,
+      "actual": 24.0
+    }
+  ],
+  "ok": true
+}

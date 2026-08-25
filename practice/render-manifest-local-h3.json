@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "render_id": "cb0e1219-34e4-441a-9f5e-2b8509a734aa",
+  "created_at": "2026-08-25T00:46:43.276672+00:00",
+  "project": "jiaozi-fan-action",
+  "engine": "local-h3",
+  "mode": "ref2va",
+  "delivery": {
+    "width": 1376,
+    "height": 768,
+    "duration_seconds": 10.125,
+    "fps": 24.0,
+    "audio": true
+  },
+  "generation": {
+    "steps": 20,
+    "turbo": false,
+    "seed": 830274619
+  },
+  "prompt": {
+    "path": "prompts/minimax-h3-ref2va-prompt.txt",
+    "exists": true,
+    "bytes": 7165,
+    "sha256": "F3366A45A11BEDB6957205C38831272DB0707146EAD259106AB3FD32E1933D99"
+  },
+  "references": [
+    {
+      "path": "references/jiaozi-identity-front.png",
+      "exists": true,
+      "bytes": 2545902,
+      "sha256": "D7C21D1C0344E3773B0A218258F035F700DA831F46463999AB7DBD1FA85EEE6A"
+    },
+    {
+      "path": "references/jiaozi-hero-reference.jpg",
+      "exists": true,
+      "bytes": 485848,
+      "sha256": "E831E959FE2E6506336C36086D6389E2572F2B450BCA17C12019554AB7A10382"
+    }
+  ],
+  "cost": {
+    "value": 0.02028,
+    "currency": "USD",
+    "basis": "estimated electricity only: 0.65 kW * 0.195 h * USD 0.16/kWh; hardware allocation is documented separately",
+    "status": "estimated"
+  },
+  "result": {
+    "job_id": "657950ba-c83b-4799-8d02-38adeadbdf30",
+    "master_path": "../media/minimax-h3-local-raw.mp4",
+    "normalized_720p_path": "../media/minimax-h3-local-720p.mp4",
+    "runtime_seconds": 702,
+    "retries": 0
+  }
+}
